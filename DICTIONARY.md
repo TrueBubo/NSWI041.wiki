@@ -1,4 +1,4 @@
-# Welcome to the NSWI041 wiki!
+# Welcome to our wiki!
 
 ## We have few words that might be confusing to understand.
 
